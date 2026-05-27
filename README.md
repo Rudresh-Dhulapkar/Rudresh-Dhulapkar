@@ -2,7 +2,7 @@
 
 # Rudresh Dhulapkar
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1200&color=4F8CC9&center=true&vCenter=true&repeat=true&width=520&lines=Python+•+Flutter+•+Web+Development;Cybersecurity+•+APIs+•+Linux;Minimal+Systems+•+Clean+Architecture" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=3500&pause=1200&color=4F8CC9&center=true&vCenter=true&width=520&lines=Python+%7C+Flutter+%7C+Web+Development;Cybersecurity+%7C+APIs+%7C+Linux;Minimal+Systems+%7C+Clean+Architecture" />
 
 </div>
 
