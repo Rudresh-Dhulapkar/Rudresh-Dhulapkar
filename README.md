@@ -1,45 +1,87 @@
-### Hi there, I'm Rudresh 👋
+<div align="center">
 
-I'm a passionate developer, focused on building Android apps, web applications, and and exploring AI & cybersecurity. I love learning new technologies and solving real-world problems with clean and simple code.
+# Rudresh Dhulapkar
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1200&color=4F8CC9&center=true&vCenter=true&repeat=true&width=520&lines=Python+•+Flutter+•+Web+Development;Cybersecurity+•+APIs+•+Linux;Minimal+Systems+•+Clean+Architecture" />
 
-## 🚀 About Me
-- 🌱 Currently Learning **Cybersecurity**
-- 🔧 Experience in **Android (Flutter)**, **Web Development**, **APIs**, and **Python**
-- 💡 Enjoy building clean, functional, and user-focused applications
+</div>
 
 ---
 
-## 🛠️ Technologies & Tools
+<div align="center">
 
-### **Languages**
-Dart · Python · JavaScript · PHP · HTML · CSS
+# Stack
 
-### **Frameworks & Libraries**
-Flutter · Bootstrap · jQuery
+<br>
 
-### **Databases**
-PostgreSQL · SQLite · MySQL
+### Languages
 
-### **Tools**
-Git & GitHub · Android Studio · VS Code · Linux
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,php,dart,html,css" />
+</p>
 
-### **Concepts**
-API Integration · OOP · MVC/MVVM · Cybersecurity Basics · Cloud (AWS Beginner)
+<br>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
+</p>
+
+<br>
+
+### Tools & Environment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,neovim,linux" />
+</p>
+
+<br>
+
+### Concepts
+
+```txt
+API Design • OOP • Cybersecurity • Cloud • Backend Systems
+```
+
+</div>
 
 ---
 
-## 🏆 Certifications
-- **Oracle Certified Foundations Associate**
-- **Google Cybersecurity Professional Certificate**
+<div align="center">
+
+# Certifications
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="320">
+
+Oracle Certified Foundations Associate
+
+</td>
+
+<td align="center" width="320">
+
+Google Cybersecurity Professional Certificate
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
-## 📫 Contact Me
-- ✉️ Email: *rudreshdhulapkar@gmail.com*    
-- 🐙 GitHub: **github.com/Rudresh-Dhulapkar**
+<div align="center">
 
----
+# Current Focus
 
-### ⭐ *“Always learning. Always building.”*
+```txt
+Cybersecurity
+Backend APIs
+Linux Workflow
+```
+
+</div>
